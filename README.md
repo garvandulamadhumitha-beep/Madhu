@@ -1,4 +1,4 @@
-# Sr Business Development Executive|corporate business development|Marketing and strategic Partnerships
+# Sr Business Development Executive | Marketing & Strategic Partnerships | Transitioning into Data Analytics | Excel · SQL · Power BI · Python
 
 <p align="center">
 Sales • Business Development • Data Analytics • CRM • Business Intelligence
@@ -71,30 +71,8 @@ I enjoy solving business problems, optimizing processes, and enhancing sales fun
 - B2B & B2C Sales Operations  
 - CRM Workflows & Customer Success  
 - Market Research & Data Collection  
-- Problem Solving + Business Sense  
-
----
-
-## 📊 Featured Projects
-
-> Adding GitHub repositories later will make these clickable case studies 👇
-
-### 🛒 **Frescho Hypermarket — Retail & Sales Analytics (Excel + Tableau)**
-- Delivered 100% accurate demand & operations insights
-- Analyzed customer & order data for planning decisions
-
-### ✈️ **Airline Database Analysis — SQL Capstone (PostgreSQL)**
-- Solved 70% analytical queries with optimized SQL logic
-- Extracted insights on bookings, capacity & passenger operations
-
-### 🏬 **ShopNest Retail Dashboard — Power BI**
-- Built DAX-based KPI dashboards for revenue & category performance
-- Identified delayed orders & customer rating patterns
-
-### 🐍 **Python Data Management (CRUD Automation)**
-- Structured DataFrames + Dictionaries for project & employee data
-- Achieved 100% accurate information access & updates
-
+- Problem Solving + Business Sense
+  
 ---
 
 ## 🏆 Achievements
